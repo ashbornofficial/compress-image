@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102A43"/><stop offset="1" stop-color="#071B2D"/></linearGradient>
+    <linearGradient id="scene" x2="0" y2="1"><stop stop-color="#DDF5F0"/><stop offset="1" stop-color="#8DCFC4"/></linearGradient>
+    <linearGradient id="brand" x2="1" y2="1"><stop stop-color="#14B8A6"/><stop offset="1" stop-color="#0B5F59"/></linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1160" cy="70" r="270" fill="#14B8A6" opacity=".07"/><circle cx="40" cy="640" r="250" fill="#14B8A6" opacity=".06"/>
+  <g transform="translate(78 68)"><rect width="60" height="60" rx="16" fill="url(#brand)"/><rect x="12" y="9" width="36" height="32" rx="7" fill="#fff"/><circle cx="21" cy="18" r="3.5" fill="#14B8A6"/><path d="m16 36 9-10 7 6 5-5 7 9H16Z" fill="#102A43"/><path d="M8 51h15m-5-5 5 5-5 5m38-5H41m5-5-5 5 5 5" stroke="#fff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="154" y="94" fill="#fff" font-family="Arial, sans-serif" font-size="28" font-weight="700">Compress Image</text>
+  <text x="155" y="120" fill="#B8CED8" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">PHP IMAGE TOOLKIT</text>
+  <text x="80" y="248" fill="#fff" font-family="Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Everyday image</text>
+  <text x="80" y="314" fill="#5EEAD4" font-family="Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">tools, all in one.</text>
+  <text x="82" y="370" fill="#D3E1E8" font-family="Arial, sans-serif" font-size="21">Compress, resize, crop, convert, rotate, merge,</text>
+  <text x="82" y="402" fill="#D3E1E8" font-family="Arial, sans-serif" font-size="21">and export images to PDF.</text>
+  <g font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#DDF8F4"><rect x="80" y="457" width="111" height="38" rx="19" fill="#17435A" stroke="#3F7282"/><text x="106" y="481">PHP + GD</text><rect x="202" y="457" width="122" height="38" rx="19" fill="#17435A" stroke="#3F7282"/><text x="225" y="481">JavaScript</text><rect x="335" y="457" width="157" height="38" rx="19" fill="#17435A" stroke="#3F7282"/><text x="356" y="481">Browser tools</text></g>
+  <text x="82" y="562" fill="#91AEBB" font-family="Arial, sans-serif" font-size="16">compressimage.in</text>
+
+  <rect x="648" y="66" width="558" height="508" rx="24" fill="#F8FCFB"/>
+  <path d="M672 66h510a24 24 0 0 1 24 24v34H648V90a24 24 0 0 1 24-24Z" fill="#EAF4F2"/>
+  <circle cx="677" cy="94" r="5" fill="#F58A86"/><circle cx="696" cy="94" r="5" fill="#E9BD64"/><circle cx="715" cy="94" r="5" fill="#43B890"/>
+  <rect x="1000" y="82" width="177" height="25" rx="12" fill="#D9E8E5"/><text x="1022" y="99" fill="#55717B" font-family="Arial, sans-serif" font-size="11">compressimage.in</text>
+  <text x="682" y="160" fill="#102A43" font-family="Arial, sans-serif" font-size="18" font-weight="700">Your image toolkit</text><text x="682" y="182" fill="#6C8189" font-family="Arial, sans-serif" font-size="12">Choose a tool to get started</text>
+  <rect x="681" y="202" width="316" height="228" rx="16" fill="#fff" stroke="#DCEAE7"/><rect x="696" y="217" width="286" height="154" rx="12" fill="url(#scene)"/>
+  <circle cx="920" cy="250" r="19" fill="#F9D889"/><path d="m696 348 74-78 52 50 44-40 116 90H696v-22Z" fill="#0F766E"/><path d="m696 355 90-48 48 31 56-57 92 79H696v-5Z" fill="#174D58"/>
+  <rect x="696" y="383" width="150" height="8" rx="4" fill="#DCEAE7"/><rect x="696" y="398" width="102" height="8" rx="4" fill="#E8F0EE"/><rect x="900" y="380" width="82" height="31" rx="15" fill="#0F766E"/><text x="918" y="400" fill="#fff" font-family="Arial, sans-serif" font-size="11" font-weight="700">Open tool</text>
+  <text x="1017" y="222" fill="#6C8189" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1">POPULAR TOOLS</text>
+  <g font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#193B4B"><rect x="1015" y="237" width="158" height="47" rx="11" fill="#EAF7F4"/><circle cx="1038" cy="260" r="11" fill="#C7ECE5"/><path d="M1032 260h12m-4-4 4 4-4 4" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="1056" y="264">Compress</text><rect x="1015" y="292" width="158" height="47" rx="11" fill="#F0F4F8"/><circle cx="1038" cy="315" r="11" fill="#DCE7EF"/><path d="M1032 315h12m-4-4 4 4-4 4" stroke="#335C72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="1056" y="319">Resize</text><rect x="1015" y="347" width="158" height="47" rx="11" fill="#F0F4F8"/><circle cx="1038" cy="370" r="11" fill="#DCE7EF"/><path d="M1033 365h10v10h-10z" stroke="#335C72" stroke-width="1.5"/><text x="1056" y="374">Convert</text></g>
+  <rect x="681" y="448" width="492" height="1" fill="#E1ECE9"/><g font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#45616D"><text x="690" y="484">CROP</text><text x="784" y="484">ROTATE</text><text x="891" y="484">MERGE</text><text x="990" y="484">PDF</text><text x="1075" y="484">KB SIZE</text></g>
+  <rect x="681" y="510" width="492" height="42" rx="12" fill="#102A43"/><text x="704" y="536" fill="#D8E8EC" font-family="Arial, sans-serif" font-size="13" font-weight="700">Compress · Resize · Crop · Convert · PDF · More</text>
+</svg>

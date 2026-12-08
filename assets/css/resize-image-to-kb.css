@@ -1,0 +1,15 @@
+/**
+ * Resize Image to KB — extra styles
+ * Loads AFTER resize-image.css and re-uses its workspace design
+ * (setting-card, compare preview, sidebar). Only the few extras this
+ * tool needs live here, scoped under #resize-image-app.
+ */
+#resize-image-app .rk-unit{flex-shrink:0;align-self:flex-end;height:38px;display:flex;align-items:center;padding:0 12px;border:1.5px solid var(--rz-gray-300);border-radius:10px;background:var(--rz-gray-100);font-weight:800;font-size:.85rem;color:var(--rz-gray-600)}
+#resize-image-app .rk-help{font-size:.7rem;line-height:1.5;color:var(--rz-gray-600);margin:0}
+#resize-image-app .rk-warn{display:none;font-size:.72rem;line-height:1.5;background:#fff8e6;border:1px solid #f5d98a;color:#8a5a00;border-radius:10px;padding:8px 10px;margin:0}
+#resize-image-app .rk-warn.show{display:block}
+#resize-image-app .rk-fixed{cursor:default}
+#resize-image-app .swatch[data-bg="#FFFFFF"]{border-color:var(--rz-gray-300)}
+#resize-image-app .rk-status{margin-top:16px;border-radius:12px;padding:12px 14px;font-size:.82rem;line-height:1.55;display:none}
+#resize-image-app .rk-status.fail{display:block;background:#fff0f2;border:1px solid #f7c5ce;color:var(--rz-red-dark)}
+#resize-image-app .main-title small{font-weight:600;color:var(--rz-gray-400);margin-left:6px}

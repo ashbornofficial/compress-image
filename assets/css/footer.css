@@ -1,0 +1,89 @@
+/* ==========================================================================
+   Component: Footer
+   ========================================================================== */
+
+.site-footer {
+  background: var(--color-text);
+  color: #D1D5DB;
+  padding-top: var(--space-9);
+}
+
+.site-footer__top {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-7);
+  padding-bottom: var(--space-8);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media (min-width: 720px) {
+  .site-footer__top { grid-template-columns: 1.4fr repeat(4, 1fr); }
+}
+
+.site-footer__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--color-white);
+}
+
+.site-footer__tagline {
+  margin-top: var(--space-3);
+  font-size: var(--fs-small);
+  color: #9CA3AF;
+  max-width: 32ch;
+  line-height: 1.55;
+}
+
+.site-footer__col h3 {
+  font-size: var(--fs-small);
+  color: var(--color-white);
+  font-weight: 700;
+  margin-bottom: var(--space-4);
+}
+
+.site-footer__col ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.site-footer__col a {
+  font-size: var(--fs-small);
+  color: #9CA3AF;
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.site-footer__col a:hover { color: var(--color-white); }
+
+.site-footer__social {
+  flex-direction: row !important;
+  gap: var(--space-3) !important;
+}
+
+.site-footer__social a {
+  display: inline-flex;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius-pill);
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.site-footer__social a:hover { background: rgba(255, 255, 255, 0.14); }
+
+.site-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-block: var(--space-6);
+  font-size: var(--fs-caption);
+  color: #9CA3AF;
+}

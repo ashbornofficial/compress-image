@@ -1,0 +1,52 @@
+/* ==========================================================================
+   Component: Footer CTA Banner
+   ========================================================================== */
+
+.cta-banner {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  padding-block: var(--space-8);
+}
+
+.cta-banner__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-5);
+}
+
+@media (min-width: 720px) {
+  .cta-banner__inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-6);
+  }
+}
+
+.cta-banner__heading {
+  font-size: var(--fs-h2);
+  color: var(--color-white);
+  max-width: 520px;
+}
+
+.cta-banner__sub {
+  margin-top: var(--space-2);
+  font-size: var(--fs-body-lg);
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 480px;
+}
+
+.cta-banner__btn {
+  background: var(--color-white);
+  color: var(--color-primary-dark);
+  box-shadow: 0 12px 28px rgba(17, 24, 39, 0.18);
+  flex-shrink: 0;
+}
+
+.cta-banner__btn svg path { stroke: var(--color-primary-dark); }
+
+.cta-banner__btn:hover {
+  background: var(--color-white);
+  transform: translateY(-1px);
+  box-shadow: 0 16px 36px rgba(17, 24, 39, 0.22);
+}
