@@ -10,4 +10,4 @@ Disallow: /components/
 Disallow: /assets/
 
 # Sitemap
-Sitemap: https://compressimage.in/sitemap.xml
+Sitemap: https://yourdomain .com/sitemap.xml
