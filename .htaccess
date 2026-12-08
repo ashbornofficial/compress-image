@@ -1,0 +1,35 @@
+# Disable directory listing
+Options -Indexes
+
+RewriteEngine On
+
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+# Existing files/folders ko directly serve karo
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Image Tools
+RewriteRule ^compress-image/?$ pages/compress-image.php [L,QSA]
+RewriteRule ^image-size-increaser/?$ pages/image-size-increaser.php [L,QSA]
+RewriteRule ^resize-image/?$ pages/resize-image.php [L,QSA]
+RewriteRule ^resize-image-to-kb/?$ pages/resize-image-to-kb.php [L,QSA]
+RewriteRule ^crop-image/?$ pages/crop-image.php [L,QSA]
+RewriteRule ^convert-image/?$ pages/convert-image.php [L,QSA]
+RewriteRule ^image-to-pdf/?$ pages/image-to-pdf.php [L,QSA]
+RewriteRule ^merge-images/?$ pages/merge-images.php [L,QSA]
+RewriteRule ^rotate-image/?$ pages/rotate-image.php [L,QSA]
+RewriteRule ^all-tools/?$ pages/all-tools.php [L,QSA]
+# Static Pages
+RewriteRule ^about-us/?$ pages/about.php [L,QSA]
+RewriteRule ^contact-us/?$ pages/contact.php [L,QSA]
+RewriteRule ^privacy-policy/?$ pages/privacy-policy.php [L,QSA]
+RewriteRule ^disclaimer/?$ pages/disclaimer.php [L,QSA]
+RewriteRule ^terms-and-conditions/?$ pages/terms.php [L,QSA]
+
+
+
+# Protect sensitive folders
+RewriteRule ^includes/ - [F,L]
+RewriteRule ^\.private/ - [F,L]
+RewriteRule ^\.git(?:/|$) - [F,L]
