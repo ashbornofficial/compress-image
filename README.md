@@ -6,7 +6,7 @@
 
 Compress Image is a PHP and JavaScript website with browser-based tools to compress, resize, crop, convert, rotate, merge, and export images as PDFs. The Image Size Increaser uses PHP and GD for server-side processing.
 
-**Website:** [compressimage.in](https://compressimage.in)
+**Website:** [compressimage.in](https://compressimage.ai.studio)
 
 ![Compress Image toolkit overview: compress, resize, crop, rotate, convert, export images to PDF, and merge](docs/toolkit-overview.png)
 
