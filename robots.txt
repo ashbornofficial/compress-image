@@ -1,0 +1,13 @@
+User-agent: *
+
+# Allow all public pages
+Allow: /
+
+# Block private/system folders
+Disallow: /.private/
+Disallow: /includes/
+Disallow: /components/
+Disallow: /assets/
+
+# Sitemap
+Sitemap: https://compressimage.in/sitemap.xml
